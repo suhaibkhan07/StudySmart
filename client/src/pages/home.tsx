@@ -61,15 +61,15 @@ export default function Home() {
     <div className="pt-16">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center hero-parallax" style={{
-        backgroundImage: "url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&h=1380')"
+        backgroundImage: "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&h=1380')"
       }}>
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
           <h2 className="text-4xl md:text-6xl lg:text-7xl font-light tracking-wide mb-6 fade-in" data-testid="text-hero-title">
-            Timeless Elegance
+            Street Culture
           </h2>
           <p className="text-lg md:text-xl font-light mb-8 max-w-2xl mx-auto fade-in" style={{ animationDelay: '0.2s' }} data-testid="text-hero-subtitle">
-            Discover our curated collection of minimalist designs that transcend seasons and trends
+            Authentic streetwear designed for the urban lifestyle and creative expression
           </p>
           <Link href="/products">
             <Button 
@@ -99,20 +99,20 @@ export default function Home() {
 
           <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
             <div className="group cursor-pointer fade-in">
-              <Link href="/products?category=Essentials">
+              <Link href="/products?category=Hoodies">
                 <div className="relative overflow-hidden mb-6">
                   <img 
-                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=1200" 
-                    alt="Essential Basics Collection" 
+                    src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=1200" 
+                    alt="Hoodies & Sweatshirts Collection" 
                     className="w-full h-96 lg:h-[500px] object-cover transition-transform duration-700 group-hover:scale-105" 
                   />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors duration-300"></div>
                 </div>
                 <h4 className="text-xl font-medium mb-2" data-testid="text-collection-essentials-title">
-                  Essential Basics
+                  Hoodies & Sweatshirts
                 </h4>
                 <p className="text-muted-foreground mb-4" data-testid="text-collection-essentials-desc">
-                  Foundational pieces for the modern wardrobe
+                  Comfortable oversized fits for everyday wear
                 </p>
                 <span className="text-sm font-medium border-b border-foreground pb-1 hover:border-muted-foreground transition-colors">
                   View Collection
@@ -121,20 +121,20 @@ export default function Home() {
             </div>
 
             <div className="group cursor-pointer fade-in" style={{ animationDelay: '0.1s' }}>
-              <Link href="/products?category=Outerwear">
+              <Link href="/products?category=Bottoms">
                 <div className="relative overflow-hidden mb-6">
                   <img 
-                    src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=1200" 
-                    alt="Evening Essentials Collection" 
+                    src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=1200" 
+                    alt="Cargo Pants & Streetwear Bottoms Collection" 
                     className="w-full h-96 lg:h-[500px] object-cover transition-transform duration-700 group-hover:scale-105" 
                   />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors duration-300"></div>
                 </div>
                 <h4 className="text-xl font-medium mb-2" data-testid="text-collection-evening-title">
-                  Evening Essentials
+                  Cargo & Streetwear Bottoms
                 </h4>
                 <p className="text-muted-foreground mb-4" data-testid="text-collection-evening-desc">
-                  Refined pieces for special occasions
+                  Functional pieces with urban style edge
                 </p>
                 <span className="text-sm font-medium border-b border-foreground pb-1 hover:border-muted-foreground transition-colors">
                   View Collection

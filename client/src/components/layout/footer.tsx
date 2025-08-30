@@ -26,16 +26,23 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/products?category=Essentials">
+                <Link href="/products?category=Hoodies">
                   <a className="hover:text-foreground transition-colors" data-testid="link-footer-essentials">
-                    Essential Basics
+                    Hoodies & Sweatshirts
+                  </a>
+                </Link>
+              </li>
+              <li>
+                <Link href="/products?category=T-Shirts">
+                  <a className="hover:text-foreground transition-colors" data-testid="link-footer-tshirts">
+                    Graphic Tees
                   </a>
                 </Link>
               </li>
               <li>
                 <Link href="/products?category=Outerwear">
                   <a className="hover:text-foreground transition-colors" data-testid="link-footer-outerwear">
-                    Evening Essentials
+                    Jackets & Outerwear
                   </a>
                 </Link>
               </li>

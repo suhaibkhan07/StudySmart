@@ -38,93 +38,125 @@ export class MemStorage implements IStorage {
   }
 
   private seedData() {
-    // Seed some sample products
+    // Seed streetwear sample products
     const sampleProducts: Product[] = [
       {
         id: "1",
-        name: "Classic White Shirt",
-        description: "A timeless white shirt crafted from premium cotton with clean lines and impeccable tailoring.",
-        price: "120.00",
-        category: "Essentials",
+        name: "Essential Oversized Hoodie",
+        description: "Heavyweight cotton blend hoodie with dropped shoulders and oversized fit. Perfect for layering and street style comfort.",
+        price: "95.00",
+        category: "Hoodies",
         images: [
-          "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
-          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
-        sizes: ["XS", "S", "M", "L", "XL"],
-        inStock: 25,
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        inStock: 45,
         featured: 1,
         createdAt: new Date(),
       },
       {
         id: "2",
-        name: "Tailored Trousers",
-        description: "Elegant tailored trousers in neutral beige, perfect for professional and casual wear.",
-        price: "180.00",
+        name: "Cargo Pants",
+        description: "Military-inspired cargo pants with multiple pockets and tapered fit. Made from durable cotton twill with adjustable cuffs.",
+        price: "85.00",
         category: "Bottoms",
         images: [
-          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
-          "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
-        sizes: ["XS", "S", "M", "L", "XL"],
-        inStock: 18,
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        inStock: 32,
         featured: 1,
         createdAt: new Date(),
       },
       {
         id: "3",
-        name: "Cashmere Sweater",
-        description: "Luxuriously soft cashmere sweater in a minimalist design that elevates any outfit.",
-        price: "240.00",
-        category: "Knitwear",
+        name: "Vintage Wash Graphic Tee",
+        description: "Relaxed fit graphic t-shirt with vintage wash treatment. Features original artwork and premium cotton construction.",
+        price: "45.00",
+        category: "T-Shirts",
         images: [
-          "https://images.unsplash.com/photo-1571945153237-4929e783af4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
-          "https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1503341504253-dff4815485f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
-        sizes: ["XS", "S", "M", "L", "XL"],
-        inStock: 12,
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        inStock: 60,
         featured: 1,
         createdAt: new Date(),
       },
       {
         id: "4",
-        name: "Wool Coat",
-        description: "Sophisticated wool coat in timeless silhouette, crafted for enduring style and warmth.",
-        price: "380.00",
+        name: "Bomber Jacket",
+        description: "Classic bomber jacket with modern streetwear twist. Features ribbed cuffs, front zip closure and multiple pockets.",
+        price: "140.00",
         category: "Outerwear",
         images: [
           "https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
-          "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1557418669-db3f781a58c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
-        sizes: ["XS", "S", "M", "L", "XL"],
-        inStock: 8,
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        inStock: 25,
         featured: 1,
         createdAt: new Date(),
       },
       {
         id: "5",
-        name: "Silk Blouse",
-        description: "Elegant silk blouse with flowing drape and subtle sheen for effortless sophistication.",
-        price: "160.00",
-        category: "Essentials",
+        name: "Chunky Sneakers",
+        description: "Statement chunky sneakers with retro-inspired design. Features premium leather and mesh construction with chunky sole.",
+        price: "120.00",
+        category: "Footwear",
         images: [
-          "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1552346154-21d32810aba3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
-        sizes: ["XS", "S", "M", "L", "XL"],
-        inStock: 20,
+        sizes: ["7", "8", "9", "10", "11", "12"],
+        inStock: 38,
         featured: 0,
         createdAt: new Date(),
       },
       {
         id: "6",
-        name: "Leather Handbag",
-        description: "Minimalist leather handbag crafted from sustainable materials with clean architectural lines.",
-        price: "320.00",
+        name: "Crossbody Bag",
+        description: "Technical crossbody bag with multiple compartments and adjustable straps. Perfect for urban adventures and daily essentials.",
+        price: "75.00",
         category: "Accessories",
         images: [
-          "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+          "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
         ],
         sizes: ["One Size"],
-        inStock: 15,
+        inStock: 28,
+        featured: 0,
+        createdAt: new Date(),
+      },
+      {
+        id: "7",
+        name: "Wide Leg Jeans",
+        description: "Relaxed fit wide leg jeans with vintage-inspired wash. Features high waist and classic five-pocket construction.",
+        price: "90.00",
+        category: "Bottoms",
+        images: [
+          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+        ],
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        inStock: 42,
+        featured: 0,
+        createdAt: new Date(),
+      },
+      {
+        id: "8",
+        name: "Logo Baseball Cap",
+        description: "Classic six-panel baseball cap with embroidered logo. Features adjustable back strap and curved brim.",
+        price: "35.00",
+        category: "Accessories",
+        images: [
+          "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000",
+          "https://images.unsplash.com/photo-1521369909029-2afed882baee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000"
+        ],
+        sizes: ["One Size"],
+        inStock: 55,
         featured: 0,
         createdAt: new Date(),
       }

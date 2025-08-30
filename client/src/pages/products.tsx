@@ -20,10 +20,11 @@ export default function Products() {
 
   const categories = [
     "All",
-    "Essentials", 
+    "Hoodies", 
+    "T-Shirts",
     "Bottoms",
-    "Knitwear",
     "Outerwear",
+    "Footwear",
     "Accessories"
   ];
 

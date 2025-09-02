@@ -61,7 +61,7 @@ export default function Home() {
     <div className="pt-16">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center hero-parallax" style={{
-        backgroundImage: "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&h=1380')"
+        backgroundImage: "url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&h=1380')"
       }}>
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
